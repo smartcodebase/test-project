@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Yu Gothic';
+    src: url('YuGothic.eot');
+    src: url('YuGothic.eot?#iefix') format('embedded-opentype'),
+        url('YuGothic.woff2') format('woff2'),
+        url('YuGothic.woff') format('woff'),
+        url('YuGothic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
